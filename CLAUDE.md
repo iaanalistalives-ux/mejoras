@@ -37,3 +37,6 @@ No aparece en el registro de entradas del portal de los últimos 60 días (al 21
 - Un mensaje de error del panel nombra a una persona con texto fijo: debe pasar a "Datos e IA".
 - Subir un archivo son dos pasos (almacén y luego registro): si falla el segundo puede quedar un archivo suelto en el almacén.
 - Quedan nombres heredados (`jsonp()`, textos "archivo Excel original") que en realidad usan la base.
+
+## Botones por persona (desde el 02/12/2026)
+Bloque `lives-botones` (id `lsBotJs`) en `index.html`, `dashboard.html`; cada pantalla declara sus botones en `window.LS_BOT`. Códigos `MED-`, `MEJ-` en `registra_herramientas` (modo `boton`); quién los tiene, en `bot_permisos`; puerta `bot_api`. Se manejan en el Administrador de usuarios. Mientras `libre_hoy` sea verdadero solo anotan el uso, no bloquean. Es candado de pantalla: lo que guarda conserva además su permiso. Si se cambia el texto, id u `onclick` de un botón, revisar su selector.
